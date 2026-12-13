@@ -1,6 +1,0 @@
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
-"-specs=E:/ALLOFWORK/Gestell_Intern/ESP_Learning/iot_environment_monitor/build/specs/picolibc.specs"
