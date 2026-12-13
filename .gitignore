@@ -1,5 +1,10 @@
-build/**
+build/
+
 
 *.exe
 *.o
 *.log
+
+
+
+# Compiled binaries and object files (C/C++)
